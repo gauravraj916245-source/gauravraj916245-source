@@ -1,4 +1,4 @@
-![logo]("C:\Users\GAURAV KUMAR\Downloads\Gaurav Kumar.png")
+![logo](https://github.com/gauravraj916245-source/gauravraj916245-source/blob/main/Gaurav%20Kumar.png)
 <h1 align="center">Hi 👋, I'm Gaurav Kumar</h1>
 <h3 align="center">A passionate learner</h3>
 <img align="right" alt="coding" width="250" src="https://www.sarvika.com/wp-content/uploads/2021/03/Backend-Developer-Python-GIF-Dribble.gif"> 
